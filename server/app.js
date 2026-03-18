@@ -26,24 +26,6 @@ mongoose
 
 app.use(express.json());
 
-// const allowedOrigins = [
-//   "http://localhost:5173",
-//   "http://localhost:4173",
-//   "http://localhost:3000",
-//   process.env.CLIENT_ORIGIN,
-// ].filter(Boolean);
-
-// app.use(
-//   cors({
-//     origin: function (origin, cb) {
-//       if (!origin) return cb(null, true);
-//       if (allowedOrigins.includes(origin)) return cb(null, true);
-//       return cb(new Error(`CORS blocked for origin: ${origin}`));
-//     },
-//     credentials: true,
-//   }),
-// );
-
 app.use(
   session({
     secret: process.env.SESSION_SECRET || "stillroom_dev_secret",
